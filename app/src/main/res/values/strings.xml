@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ToDo 2</string>
+    <string name="todo_item_titel">Title of Todo item</string>
+    <string name="point_for_completion">Point for completion</string>
+    <string name="date_and_time">Date and time</string>
+    <string name="create">Create</string>
+</resources>
